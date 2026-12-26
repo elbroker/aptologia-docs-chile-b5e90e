@@ -1,7 +1,13 @@
-# Estudios de vivienda: Uruguay — Aptología (1927 estudios)
+# Estudios de vivienda: Italia — Aptología (1935 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
+- [Apartamentos en venta en Italia Providencia, Guadalajara (México): precio mediano $ 6.017.697, $ 71.027 por m² (diciembre de 2026)](precio-apartamentos-venta-italia-providencia-guadalajara-mexico.md) — estudio: <https://www.aptologia.com/estudios/precio-apartamentos-venta-italia-providencia-guadalajara-mexico>
+- [Apartamentos en venta en Italia: precio mediano 250.000 €, 2.543 € por m² (diciembre de 2026)](precio-apartamentos-venta-italia.md) — estudio: <https://www.aptologia.com/estudios/precio-apartamentos-venta-italia>
+- [Casas en venta en Italia: precio mediano 309.000 €, 2.021 € por m² (diciembre de 2026)](precio-casas-venta-italia.md) — estudio: <https://www.aptologia.com/estudios/precio-casas-venta-italia>
+- [Venta de vivienda de 2 habitaciones en Italia: mediana 160.000 € para 60 m² (diciembre de 2026)](precio-2-habitaciones-venta-italia.md) — estudio: <https://www.aptologia.com/estudios/precio-2-habitaciones-venta-italia>
+- [Venta de vivienda de 3 habitaciones en Italia: mediana 260.000 € para 94 m² (diciembre de 2026)](precio-3-habitaciones-venta-italia.md) — estudio: <https://www.aptologia.com/estudios/precio-3-habitaciones-venta-italia>
+- [Venta de vivienda de 4 o más habitaciones en Italia: mediana 309.000 € para 140 m² (diciembre de 2026)](precio-4-o-mas-habitaciones-venta-italia.md) — estudio: <https://www.aptologia.com/estudios/precio-4-o-mas-habitaciones-venta-italia>
 - [Venta en A Coruña (España) vs Almada (Portugal): Almada (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-a-coruna-es-vs-almada-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-almada-pt>
 - [Venta en A Coruña (España) vs Amarante (Portugal): A Coruña (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-a-coruna-es-vs-amarante-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-amarante-pt>
 - [Venta en A Coruña (España) vs Annecy (Francia): Annecy (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-a-coruna-es-vs-annecy-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-a-coruna-es-vs-annecy-fr>
@@ -1232,6 +1238,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Itajaí (Brasil) vs Odivelas (Portugal): Odivelas (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-itajai-br-vs-odivelas-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-itajai-br-vs-odivelas-pt>
 - [Venta en Itajaí (Brasil) vs Portimão (Portugal): Portimão (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-itajai-br-vs-portimao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-itajai-br-vs-portimao-pt>
 - [Venta en Itajaí (Brasil) vs Óbidos (Portugal): Óbidos (Portugal) es 4,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-itajai-br-vs-obidos-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-itajai-br-vs-obidos-pt>
+- [Venta en Italia según el número de baños: el m² va de 2.220 € (3 baños o más) a 2.704 € (2 baños) (diciembre de 2026)](precio-por-banos-venta-italia.md) — estudio: <https://www.aptologia.com/estudios/precio-por-banos-venta-italia>
 - [Venta en Itapema (Brasil) vs Lagoa Santa (Brasil): Itapema (Brasil) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-itapema-vs-lagoa-santa.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-itapema-vs-lagoa-santa>
 - [Venta en Itapema (Brasil) vs Montauban (Francia): Itapema (Brasil) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-itapema-br-vs-montauban-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-itapema-br-vs-montauban-fr>
 - [Venta en Itapema (Brasil) vs Paços de Ferreira (Portugal): Itapema (Brasil) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-itapema-br-vs-pacos-de-ferreira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-itapema-br-vs-pacos-de-ferreira-pt>
@@ -1929,3 +1936,4 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Ávila (España) vs Póvoa de Lanhoso (Portugal): Póvoa de Lanhoso (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-avila-es-vs-povoa-de-lanhoso-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-avila-es-vs-povoa-de-lanhoso-pt>
 - [Venta en Ávila (España) vs Rio de Janeiro (Brasil): Rio de Janeiro (Brasil) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-avila-es-vs-rio-de-janeiro-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-avila-es-vs-rio-de-janeiro-br>
 - [Venta en Ávila (España) vs Roquetas de Mar (España): Roquetas de Mar (España) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-avila-vs-roquetas-de-mar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-avila-vs-roquetas-de-mar>
+- [¿Qué tan desiguales son los precios de venta en Italia? Gini de 0,28 y el m² del 10 % más caro vale 4,2 veces el del 10 % más barato (diciembre de 2026)](desigualdad-precios-m2-venta-italia.md) — estudio: <https://www.aptologia.com/estudios/desigualdad-precios-m2-venta-italia>
